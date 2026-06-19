@@ -1,0 +1,23 @@
+{
+  "name": "rickydick",
+  "displayName": "rickydick",
+  "description": "Rick and Morty syntax colors on Catppuccin Mocha backgrounds",
+  "version": "0.0.2",
+  "publisher": "custom",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cca-cgam/rickydick.git"
+  },
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "rickydick",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rickydick.json"
+      }
+    ]
+  }
+}
